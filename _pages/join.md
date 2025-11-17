@@ -14,7 +14,7 @@ There are various ways through which we can partner with academic, industrial, o
 
 <h2 style="font-size:0.9em;"> Joining the Lab </h2>
 <div style="font-size:0.7em;">
-There are currently positions available graduate and undergraduate students. To be considered, please fill our the <a href="https://docs.google.com/forms/d/e/1FAIpQLSctMANmyO8ILlGW--aNASRGP3hy09GxvH0zzwmabuLbqxkvEg/viewform?usp=sf_link" target="_blank">following form</a>. Students are expected to be self-motivated, have strong programming skills, and be interested in conducting research at the intersection of HCI, Vis, and AI/ML.
+There are currently positions available for graduate and undergraduate students. To be considered, please fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSctMANmyO8ILlGW--aNASRGP3hy09GxvH0zzwmabuLbqxkvEg/viewform?usp=sf_link" target="_blank">following form</a>. Students are expected to be self-motivated, have strong programming skills, and be interested in conducting research at the intersection of HCI, Vis, and AI/ML.
 </div>
 <div style="font-size:0.7em; padding-top:1em;">
 You may send an <a href="mailto:insight.lab@uwaterloo.ca">email</a> with the subject line "Joining INSIGHT Lab" if you are experiencing any issues with the form. Please note that your message won't be seen if you do not have the appropriate subject line.
